@@ -52,7 +52,6 @@ my-ollama-gpu:
 
 - `charly.yml` — the `ollama-cuda:` candy entity: the `require:` on
   `pod-ollama`, the `distro:` package arm, and the `plan:` `check:` assertion.
-- `CHANGELOG/` — per-CalVer release history.
 - `README.md` — this user overview.
 
 ## Related
